@@ -1,94 +1,79 @@
 <div align="center">
 
-# 🐜 Stigmera™
+# 🐜 Stigmera
 
-### Event-Driven AI Agent OS & Automation Marketplace
+### Autonomous software factory driven by your goals
 
-*One agent works. The environment triggers the next.*
-*Like ants — but for code.*
+*You set a business goal — agents generate hypotheses, ship code,*
+*measure, and iterate until the metric is green.*
 
-[![Website](https://img.shields.io/badge/stigmera.com-coming%20soon-blueviolet?style=for-the-badge)](https://stigmera.com)
+[![Website](https://img.shields.io/badge/stigmera.ai-waitlist%20open-blueviolet?style=for-the-badge)](https://stigmera.ai)
 [![License](https://img.shields.io/badge/license-proprietary-red?style=for-the-badge)](#)
 
 ---
 
 </div>
 
-## 🧬 What is Stigmera?
+## 🏭 What is Stigmera Factory?
 
-**Stigmera** is an AI agent orchestration platform built on the principle of [**stigmergy**](https://en.wikipedia.org/wiki/Stigmergy) — the same mechanism ants use to coordinate complex behavior without central control.
+**Stigmera Factory** is an autonomous software factory. Anthropic, Google and OpenAI report that AI now writes 75–80% of their new code — but a product is more than merged code. Coding agents stop at the pull request, and a human still owns everything after it.
 
-> **Stigmergy** (Greek: *stigma* "mark" + *ergon* "work") — a mechanism of indirect coordination where one agent leaves a trace in the environment, and that trace triggers the next agent to act.
-
-In Stigmera, AI agents don't talk to each other directly. Instead, **one agent completes a task → the environment changes → the next agent is triggered automatically**. This creates emergent, scalable coordination — just like a colony of ants building a bridge.
-
-### 🛒 The App Store for AI Agents
-
-Beyond infrastructure, Stigmera is a **global marketplace for AI automations**.
-
-We provide the environment and connectors. **Creators** build fault-tolerant, multi-agent workflows (swarms) and publish them. **Businesses** buy these plug-and-play automations with one click.
-
-*You build the swarm. The environment runs it. The marketplace monetizes it.*
-
-## ⚡ Core Concepts
-
-| Concept | Description |
-|---------|-------------|
-| **Event-Driven** | Agents react to environmental changes, not direct commands |
-| **Decentralized** | No central orchestrator — coordination emerges from the environment |
-| **Composable** | Chain agents like LEGO blocks — each one does one thing well |
-| **Marketplace-Native** | Publish your agent chains to the Stigmera Store and earn commissions on every execution |
-| **Observable** | Every trace, every trigger, every action — fully logged and auditable |
-| **Language-Agnostic** | Agents can be written in any language, using any LLM |
-
-## 🏗️ Architecture
+The Factory owns the metric instead:
 
 ```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   Agent A    │     │   Agent B    │     │   Agent C    │
-│  (Planner)   │     │   (Coder)    │     │  (Reviewer)  │
-└──────┬───────┘     └──────┬───────┘     └──────┬───────┘
-       │                    │                    │
-       ▼                    ▼                    ▼
-╔══════════════════════════════════════════════════════════╗
-║                   STIGMERA ENVIRONMENT                   ║
-║                                                          ║
-║   Traces → Events → Triggers → Actions → New Traces      ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
+goal → hypotheses → tickets → code → gates → deploy → measure → next iteration
 ```
 
-**Agent A** finishes planning → leaves a trace (plan.md) →  
-**Agent B** is triggered → writes code → leaves a trace (code changes) →  
-**Agent C** is triggered → reviews the code → leaves a trace (review feedback) →  
-The cycle continues...
+A **goal** is a first-class entity: a metric from a closed catalog, a frozen baseline, a target, and guardrails. Agents propose hypotheses and ship them as tickets through a full SDLC — branches, enforced standards, test gates, blue-green deploys. Then the platform measures the metric and decides what happens next.
 
-## 🎯 Use Cases & Marketplace Categories
+> **Coding agents stop at the pull request. The Factory stops when the metric is green.**
 
-- 🛠️ **Autonomous Software Development** — Plan → Code → Test → Deploy pipelines
-- 🛒 **Ready-to-Use Business Swarms** — Buy pre-built workflows (e.g., "Lead Gen → CRM → Email Outreach")
-- 📊 **Data Processing Chains** — Extract → Transform → Analyze → Report
-- 🔒 **Security Monitoring** — Detect → Analyze → Respond → Document
-- 🏢 **Physical World & Smart Home** — Trigger → Process → Hardware Execution
+## 🔒 Autonomy you can audit
+
+Full autonomy without measurement is how agent projects die. The Factory is built the other way around:
+
+| Guardrail | How it works |
+|-----------|--------------|
+| **Anti-Goodhart metrics** | Every goal metric ships with a counter-metric — gaming one number trips its antagonist |
+| **Platform verdicts** | Hypothesis verdicts are computed from numbers; agents cannot mark their own work "confirmed" |
+| **Enforced standards** | Standards are tests at the deploy gate, not conventions |
+| **Human on the trigger** | Deploys are manual, budgets are capped, every step leaves an auditable trace |
+
+## 🧬 Why "Stigmera"?
+
+Termites build cathedrals without an architect. They coordinate through [**stigmergy**](https://en.wikipedia.org/wiki/Stigmergy) (Greek: *stigma* "mark" + *ergon* "work") — traces left in a shared environment, where one agent's trace triggers the next agent to act.
+
+Our agents work the same way: tickets, branches, standards, metrics and memory are the trail one agent leaves and the next one follows. No central choreographer — coordination emerges from the environment.
+
+**Stigmera = stigmergy + era.**
+
+## 📦 Made in the Factory
+
+The factory builds real products — including itself:
+
+| Product | What it is | Status |
+|---------|------------|--------|
+| **Stigmera Factory** | The autonomous software factory — it deploys itself | private beta in development |
+| **Inktide** | Multiplayer territory-capture mobile game | coming to stores |
+| **Stigmera Fluent** | Real-time call translation for Windows | in development |
+| **Stigmera Live** | The streaming studio we broadcast with | in development |
+| **stigmera.ai** | The website, built and shipped by the Factory | live |
 
 ## 🗺️ Roadmap
 
-- [x] Concept & Architecture Design
-- [x] Brand & Identity (stigmera.ai / stigmera.com)
-- [ ] Core Event Engine
-- [ ] Agent SDK (Python, TypeScript)
-- [ ] Environment Trace Protocol
-- [ ] Web Dashboard & Dev Hub
-- [ ] **Stigmera Marketplace (Creator Monetization)**
-- [ ] Public Beta
+- [x] Autonomous delivery platform: tickets → code → gates → blue-green deploys (self-deploying)
+- [x] Goal contour: metric catalog, frozen baselines, anti-Goodhart guardrails, platform verdicts
+- [x] First products in the Factory pipeline (Inktide, Fluent, Live, stigmera.ai)
+- [ ] Building in public: **"$1M in public"** — daily streams of agents shipping a product portfolio
+- [ ] Private beta via waitlist
+- [ ] Stigmera Apps — distribution for autonomous software *(vision)*
 
-## 🤝 Stay Connected
+## 🤝 Stay connected
 
 | Channel | Link |
 |---------|------|
-| 🌐 Website | [stigmera.com](https://stigmera.com) *(coming soon)* |
+| 🌐 Website & waitlist | [stigmera.ai](https://stigmera.ai) |
 | 🐙 GitHub | [github.com/Stigmera](https://github.com/Stigmera) |
-| ✉️ Contact | Coming soon |
 
 ---
 
@@ -96,7 +81,7 @@ The cycle continues...
 
 *Built with the belief that the best coordination is indirect.*
 
-**Stigmera™** — Where agents leave traces, and intelligence emerges.
+**Stigmera** — set the goal; the factory ships.
 
 *© 2026 Stigmera. All rights reserved.*
 
